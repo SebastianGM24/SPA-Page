@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LARA - Products</title>
+  <link rel="stylesheet" href="/Programas/spa-website/Stylessheets/productsStyles.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/Programas/spa-website/Websites/index.html" class="logo">LARA</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/Programas/spa-website/Websites/index.html">Home</a></li>
+        <li><a href="/Programas/spa-website/Services/Service.html">Services</a></li>
+        <li><a href="/Programas/spa-website/Websites/Contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="products-hero">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title">Our Products</h1>
+      <p class="hero-subtitle" id="hero-subtitle">Premium spa products designed for beauty, wellness, and relaxation</p>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- Category Navigation -->
+  <section class="category-nav">
+    <div class="container">
+      <div class="category-buttons">
+        <button class="category-btn active" onclick="showCategory('all')" data-category="all">
+          <span class="category-icon">✨</span>
+          <span>All Products</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('skincare')" data-category="skincare">
+          <span class="category-icon">🌟</span>
+          <span>Skincare</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('essential-oils')" data-category="essential-oils">
+          <span class="category-icon">🌿</span>
+          <span>Essential Oils</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('haircare')" data-category="haircare">
+          <span class="category-icon">💫</span>
+          <span>Haircare</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('wellness')" data-category="wellness">
+          <span class="category-icon">🧘</span>
+          <span>Wellness</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-count">
+        <span id="products-counter">Showing all products</span>
+      </div>
+      
+      <div class="products-grid" id="products-grid">
+        
+        <!-- Skincare Products -->
+        <div class="product-card skincare" data-aos="fade-up" data-aos-delay="100">
+          <div class="product-image">
+            <img src="/Programas/spa-website/img/ChatGPT Image 9 dic 2025, 15_42_51.png" alt="Moisturizing Facial Cream">
+            <div class="product-badge">Best Seller</div>
+            <div class="product-category-label">Skincare</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Moisturizing Facial Cream</h3>
+            <p class="product-description">Deep hydration with natural extracts and vitamins. Perfect for all skin types, providing long-lasting moisture and a healthy glow.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$25.00</span>
+                <span class="size">50ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Natural extracts</span>
+                <span class="feature">✓ All skin types</span>
+                <span class="feature">✓ Long-lasting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card skincare" data-aos="fade-up" data-aos-delay="200">
+          <div class="product-image">
+            <img src="/Programas/spa-website/img/Serum_vitamina_c_2_2048x.webp" alt="Vitamin C Serum">
+            <div class="product-badge premium">Premium</div>
+            <div class="product-category-label">Skincare</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Vitamin C Serum</h3>
+            <p class="product-description">Brightening serum with 20% Vitamin C to reduce dark spots and enhance skin radiance. Anti-aging formula for youthful skin.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$35.00</span>
+                <span class="size">30ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ 20% Vitamin C</span>
+                <span class="feature">✓ Anti-aging</span>
+                <span class="feature">✓ Brightening</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card skincare" data-aos="fade-up" data-aos-delay="300">
+          <div class="product-image">
+            <img src="/img/Gemini_Generated_Image_qjnt46qjnt46qjnt.png" alt="Gentle Cleanser">
+            <div class="product-category-label">Skincare</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Gentle Foam Cleanser</h3>
+            <p class="product-description">Mild foaming cleanser that removes impurities while maintaining skin's natural moisture barrier. Suitable for sensitive skin.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$22.00</span>
+                <span class="size">150ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Gentle formula</span>
+                <span class="feature">✓ Sensitive skin</span>
+                <span class="feature">✓ pH balanced</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Essential Oils -->
+        <div class="product-card essential-oils" data-aos="fade-up" data-aos-delay="400">
+          <div class="product-image">
+            <img src="/Programas/spa-website/img/715mAQuqhjL._UF1000,1000_QL80_.jpg" alt="Lavender Essential Oil">
+            <div class="product-badge popular">Popular</div>
+            <div class="product-category-label">Essential Oil</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Lavender Essential Oil</h3>
+            <p class="product-description">Premium aromatherapy for complete relaxation. 100% pure lavender oil perfect for diffusing, massage, or adding to bath water.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$18.00</span>
+                <span class="size">15ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ 100% pure</span>
+                <span class="feature">✓ Relaxation</span>
+                <span class="feature">✓ Aromatherapy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card essential-oils" data-aos="fade-up" data-aos-delay="500">
+          <div class="product-image">
+            <img src="img/ProductosLara6.jpg" alt="Eucalyptus Essential Oil">
+            <div class="product-category-label">Essential Oil</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Eucalyptus Essential Oil</h3>
+            <p class="product-description">Refreshing and invigorating eucalyptus oil. Perfect for clearing the mind and creating an energizing atmosphere.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$16.00</span>
+                <span class="size">15ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Refreshing</span>
+                <span class="feature">✓ Energizing</span>
+                <span class="feature">✓ Mind clearing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Haircare Products -->
+        <div class="product-card haircare" data-aos="fade-up" data-aos-delay="600">
+          <div class="product-image">
+            <img src="img/ProductosLara3.jpg" alt="Organic Shampoo">
+            <div class="product-badge">Organic</div>
+            <div class="product-category-label">Haircare</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Organic Shampoo</h3>
+            <p class="product-description">Gentle cleansing and hair strengthening with organic botanicals. Sulfate-free formula that nourishes from root to tip.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$20.00</span>
+                <span class="size">250ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Sulfate-free</span>
+                <span class="feature">✓ Organic botanicals</span>
+                <span class="feature">✓ Strengthening</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card haircare" data-aos="fade-up" data-aos-delay="700">
+          <div class="product-image">
+            <img src="img/ProductosLara7.jpg" alt="Nourishing Conditioner">
+            <div class="product-category-label">Haircare</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Nourishing Conditioner</h3>
+            <p class="product-description">Deep conditioning treatment that repairs and protects hair. Leaves hair soft, manageable, and beautifully shiny.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$24.00</span>
+                <span class="size">250ml</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Deep conditioning</span>
+                <span class="feature">✓ Repair formula</span>
+                <span class="feature">✓ Shine enhancing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wellness Products -->
+        <div class="product-card wellness" data-aos="fade-up" data-aos-delay="800">
+          <div class="product-image">
+            <img src="img/ProductosLara8.jpg" alt="Aromatherapy Candle">
+            <div class="product-badge">Handmade</div>
+            <div class="product-category-label">Wellness</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Aromatherapy Candle</h3>
+            <p class="product-description">Hand-poured soy candle with essential oils. Creates a calming atmosphere perfect for meditation and relaxation.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$28.00</span>
+                <span class="size">220g</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Soy wax</span>
+                <span class="feature">✓ Essential oils</span>
+                <span class="feature">✓ 45-hour burn</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card wellness" data-aos="fade-up" data-aos-delay="900">
+          <div class="product-image">
+            <img src="img/ProductosLara9.jpg" alt="Bath Salts">
+            <div class="product-category-label">Wellness</div>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">Relaxing Bath Salts</h3>
+            <p class="product-description">Himalayan salt blend with lavender and chamomile. Perfect for a luxurious, stress-relieving bath experience.</p>
+            <div class="product-details">
+              <div class="product-info">
+                <span class="price">$15.00</span>
+                <span class="size">300g</span>
+              </div>
+              <div class="product-features">
+                <span class="feature">✓ Himalayan salt</span>
+                <span class="feature">✓ Lavender blend</span>
+                <span class="feature">✓ Stress relief</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Enhance Your Beauty Routine</h2>
+        <p class="cta-description">Discover our complete collection of premium spa products and create your perfect self-care ritual.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="cta-btn primary">Shop Now</a>
+          <a href="tel:+1234567890" class="cta-btn secondary">Get Recommendations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/Programas/spa-website/Scripts/productsScript.js"></script>
+</body>
+</html>

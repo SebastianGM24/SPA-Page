@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LARA - Spa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Programas/spa-website/Stylessheets/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/Programas/spa-website/Websites/index.html" class="logo">LARA</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/Programas/spa-website/Services/Service.html">Services</a></li>
+        <li><a href="/Programas/spa-website/Services/Products.html">Products</a></li>
+        <li><a href="/Programas/spa-website/Websites/Contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Carousel -->
+  <section class="hero">
+    <!-- Carrusel de imágenes de fondo -->
+    <div class="hero-carousel">
+      <div class="carousel-slide active" data-bg="/Programas/spa-website/img/facials.jpg"></div>
+      <div class="carousel-slide" data-bg="/Programas/spa-website/img/body-sculping.jpg"></div>
+      <div class="carousel-slide" data-bg="/Programas/spa-website/img/eyelash-extensions.png"></div>
+      <div class="carousel-slide" data-bg="/Programas/spa-website/img/permanent-makeup.png"></div>
+      <div class="carousel-slide" data-bg="/Programas/spa-website/img/head-spa.png"></div>
+    </div>
+
+    <!-- Overlay gradiente -->
+    <div class="hero-overlay"></div>
+
+    <!-- Floating elements -->
+    <div class="floating-element">🌿</div>
+    <div class="floating-element">✨</div>
+    <div class="floating-element">🌸</div>
+    
+    <!-- Contenido del hero -->
+    <div class="hero-content">
+      <h1 class="hero-title">LARA</h1>
+      <p class="hero-subtitle">House of Beauty</p>
+      <p class="hero-description">
+        Transform your natural beauty with our premium spa treatments. Experience luxury, wellness, and rejuvenation in our serene sanctuary designed just for you.
+      </p>
+      <a href="#services" class="cta-button">
+        <span>Discover Our Services</span>
+      </a>
+    </div>
+
+    <!-- Indicadores de puntos -->
+    <div class="carousel-indicators">
+      <button class="indicator active" data-slide="0"></button>
+      <button class="indicator" data-slide="1"></button>
+      <button class="indicator" data-slide="2"></button>
+      <button class="indicator" data-slide="3"></button>
+      <button class="indicator" data-slide="4"></button>
+    </div>
+
+    <!-- Información de la slide actual -->
+    <div class="slide-info">
+      <span class="slide-title">Facial Treatments</span>
+      <span class="slide-counter">1 / 5</span>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services">
+    <div class="section-header scroll-reveal">
+      <h2 class="section-title">Our Signature Services</h2>
+      <p class="section-subtitle">
+        Indulge in our carefully curated treatments designed to enhance your natural beauty and promote inner wellness
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card scroll-reveal stagger-1">
+        <div class="service-icon">✨</div>
+        <h3 class="service-title">Facials</h3>
+        <p class="service-description">
+          Personalized facial treatments using premium ingredients to rejuvenate and revitalize your skin with lasting results.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#facials" class="service-link">Learn More</a>
+      </div>
+
+      <div class="service-card scroll-reveal stagger-2">
+        <div class="service-icon">💫</div>
+        <h3 class="service-title">Body Sculpting</h3>
+        <p class="service-description">
+          Advanced non-invasive body contouring techniques to help you achieve your ideal silhouette naturally and safely.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#body" class="service-link">Learn More</a>
+      </div>
+
+      <div class="service-card scroll-reveal stagger-3">
+        <div class="service-icon">🎨</div>
+        <h3 class="service-title">Permanent Makeup</h3>
+        <p class="service-description">
+          Enhance your features with natural-looking, long-lasting semi-permanent makeup artistry by certified professionals.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#brows" class="service-link">Learn More</a>
+      </div>
+
+      <div class="service-card scroll-reveal stagger-4">
+        <div class="service-icon">👁️</div>
+        <h3 class="service-title">Eyelash Extensions</h3>
+        <p class="service-description">
+          Add dramatic volume and length to your natural lashes with our premium extension techniques and quality materials.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#brows" class="service-link">Learn More</a>
+      </div>
+
+      <div class="service-card scroll-reveal stagger-5">
+        <div class="service-icon">🌿</div>
+        <h3 class="service-title">Scalp Micropigmentation</h3>
+        <p class="service-description">
+          Revolutionary aesthetic solution to restore the appearance of fuller, denser hair with natural-looking results.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#body" class="service-link">Learn More</a>
+      </div>
+
+      <div class="service-card scroll-reveal stagger-6">
+        <div class="service-icon">🧘</div>
+        <h3 class="service-title">Head Spa</h3>
+        <p class="service-description">
+          Luxurious scalp treatments that promote relaxation, improve circulation, and encourage healthy hair growth.
+        </p>
+        <a href="/Programas/spa-website/Services/Service.html#body" class="service-link">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="/Programas/spa-website/Scripts/script.js"></script>
+</body>
+</html>

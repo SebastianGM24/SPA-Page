@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LARA - Services</title>
+  <link rel="stylesheet" href="/Programas/spa-website/Stylessheets/serviceStyles.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/Programas/spa-website/Websites/index.html" class="logo">LARA</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/Programas/spa-website/Websites/index.html">Home</a></li>
+        <li><a href="/Programas/spa-website/Services/Products.html">Products</a></li>
+        <li><a href="/Programas/spa-website/Websites/Contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="services-hero">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title">Our Services</h1>
+      <p class="hero-subtitle" id="hero-subtitle">Discover our premium treatments designed to enhance your natural beauty</p>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- Auto-Hide Category Navigation -->
+  <section class="category-nav">
+    <div class="container">
+      <div class="category-buttons">
+        <button class="category-btn active" onclick="showCategory('all')" data-category="all">
+          <span class="category-icon">✨</span>
+          <span>All Services</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('facials')" data-category="facials">
+          <span class="category-icon">🌟</span>
+          <span>Facials</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('brows')" data-category="brows">
+          <span class="category-icon">👁️</span>
+          <span>Brows & Lashes</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('body')" data-category="body">
+          <span class="category-icon">💫</span>
+          <span>Body Treatments</span>
+        </button>
+        <button class="category-btn" onclick="showCategory('waxing')" data-category="waxing">
+          <span class="category-icon">🌿</span>
+          <span>Waxing</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <div class="container">
+      <div class="services-count">
+        <span id="services-counter">Showing all services</span>
+      </div>
+      
+      <div class="services-grid" id="services-grid">
+        
+        <!-- Facial Services -->
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-image">
+            <img src="/Programas/spa-website/img/facials.jpg" alt="LARA Classic Facial" onerror="this.style.display='none'">
+            <div class="service-badge">Popular</div>
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">LARA Classic Facial</h3>
+            <p class="service-description">Deep cleansing with exfoliation, steam, extractions, and mask. Includes neck, shoulder, and hand massage. Suitable for all skin types.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">60 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Deep cleansing</span>
+                <span class="feature">✓ Relaxing massage</span>
+                <span class="feature">✓ All skin types</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-image">
+            <img src="/Programas/spa-website/img/head-spa.png" alt="HydraFacial" onerror="this.style.display='none'">
+            <div class="service-badge premium">Premium</div>
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">HydraFacial</h3>
+            <p class="service-description">Resurfacing treatment that cleanses, exfoliates, extracts, and hydrates while infusing antioxidants, peptides, and hyaluronic acid.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">90 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Advanced technology</span>
+                <span class="feature">✓ Instant results</span>
+                <span class="feature">✓ No downtime</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-image">
+            <img src="/Programas/spa-website/img/eyelash-extensions.png" alt="Microdermabrasion" onerror="this.style.display='none'">
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Microdermabrasion</h3>
+            <p class="service-description">Progressive method to refine skin texture while tightening deeper layers with vacuum stimulation technology.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">60 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Skin refinement</span>
+                <span class="feature">✓ Texture improvement</span>
+                <span class="feature">✓ Professional grade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-image">
+            <img src="/Programas/spa-website/img/permanent-makeup.png" alt="Radio Frequency Treatment" onerror="this.style.display='none'">
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Radio Frequency Treatment</h3>
+            <p class="service-description">Non-invasive treatment that tightens loose skin using RF energy. Effective for forehead, under-eyes, cheeks, jawline, and neck.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">90 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Skin tightening</span>
+                <span class="feature">✓ Non-invasive</span>
+                <span class="feature">✓ Anti-aging</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-image">
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Dermaplaning</h3>
+            <p class="service-description">Exfoliating procedure using a dermatome blade to remove dead skin and fine hairs. Leaves skin smooth, youthful, and radiant.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">75 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Smooth texture</span>
+                <span class="feature">✓ Instant glow</span>
+                <span class="feature">✓ Hair removal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card facials" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-image">
+            <div class="service-category-label">Facial</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Acne Facial</h3>
+            <p class="service-description">Deep cleansing facial with purification, extractions, high frequency, oxygen, and hydration to target breakouts.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$125</span>
+                <span class="duration">75 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Acne treatment</span>
+                <span class="feature">✓ Deep cleansing</span>
+                <span class="feature">✓ Prevention focus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brows & Lashes Services -->
+        <div class="service-card brows" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-image">
+            <div class="service-badge premium">Premium</div>
+            <div class="service-category-label">Brows</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Microblading</h3>
+            <p class="service-description">Semi-permanent tattoo technique creating natural-looking, well-defined brows. Results last 12–24 months depending on skin type.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">Price varies</span>
+                <span class="duration">150 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Natural look</span>
+                <span class="feature">✓ Long lasting</span>
+                <span class="feature">✓ Professional artistry</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card brows" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-image">
+            <div class="service-category-label">Brows</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Eyebrow Tint</h3>
+            <p class="service-description">Semi-permanent brow tint to enhance color and definition for beautifully shaped eyebrows.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$40</span>
+                <span class="duration">30 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Color enhancement</span>
+                <span class="feature">✓ Quick service</span>
+                <span class="feature">✓ Natural tones</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card brows" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-image">
+            <div class="service-badge popular">Popular</div>
+            <div class="service-category-label">Lashes</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Eyelash Lifting & Tint</h3>
+            <p class="service-description">Lift and curl natural lashes while adding a tint for enhanced definition and dramatic effect.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$105</span>
+                <span class="duration">60 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Natural enhancement</span>
+                <span class="feature">✓ No extensions needed</span>
+                <span class="feature">✓ Long-lasting curl</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card brows" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-image">
+            <div class="service-category-label">Lips</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Lip Touch Up (6 Weeks)</h3>
+            <p class="service-description">Follow-up session for lip pigmentation performed 6 weeks after initial treatment for perfect results.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$150</span>
+                <span class="duration">90 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Touch-up service</span>
+                <span class="feature">✓ Color perfection</span>
+                <span class="feature">✓ Long-term results</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Body Services -->
+        <div class="service-card body" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-image">
+            <div class="service-category-label">Body</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Volume Removal</h3>
+            <p class="service-description">Professional and safe removal of lash extensions using specialized techniques and premium products.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$65</span>
+                <span class="duration">30 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Safe removal</span>
+                <span class="feature">✓ Professional technique</span>
+                <span class="feature">✓ Lash protection</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Waxing Services -->
+        <div class="service-card waxing" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-image">
+            <div class="service-category-label">Waxing</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Bikini Wax</h3>
+            <p class="service-description">Professional bikini area waxing service using premium wax for smooth, long-lasting results.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$60</span>
+                <span class="duration">30 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Professional wax</span>
+                <span class="feature">✓ Comfortable experience</span>
+                <span class="feature">✓ Long-lasting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card waxing" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-image">
+            <div class="service-category-label">Waxing</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Half Leg Wax</h3>
+            <p class="service-description">Half leg waxing service for smooth, hair-free legs using professional-grade wax products.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$60</span>
+                <span class="duration">30 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Smooth finish</span>
+                <span class="feature">✓ Quality wax</span>
+                <span class="feature">✓ Expert technique</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card waxing" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-image">
+            <div class="service-category-label">Waxing</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Upper Lip Wax</h3>
+            <p class="service-description">Precise upper lip waxing for clean, smooth results using gentle techniques.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$15</span>
+                <span class="duration">15 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Precise technique</span>
+                <span class="feature">✓ Quick service</span>
+                <span class="feature">✓ Gentle process</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card waxing" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-image">
+            <div class="service-category-label">Waxing</div>
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">Half Arm Wax</h3>
+            <p class="service-description">Half arm waxing service for smooth, hair-free arms using premium wax formulations.</p>
+            <div class="service-details">
+              <div class="service-info">
+                <span class="price">$40</span>
+                <span class="duration">30 minutes</span>
+              </div>
+              <div class="service-features">
+                <span class="feature">✓ Premium wax</span>
+                <span class="feature">✓ Smooth results</span>
+                <span class="feature">✓ Professional service</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Experience LARA?</h2>
+        <p class="cta-description">Book your appointment today and discover the perfect treatment for your beauty goals.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="cta-btn primary">Book Appointment</a>
+          <a href="tel:+1234567890" class="cta-btn secondary">Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/Programas/spa-website/Scripts/serviceScript.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LARA - Contact Us</title>
+  <link rel="stylesheet" href="/Programas/spa-website/Stylessheets/contactStyles.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/Programas/spa-website/Websites/index.html" class="logo">LARA</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/Programas/spa-website/Websites/index.html">Home</a></li>
+        <li><a href="/Programas/spa-website/Services/Service.html">Services</a></li>
+        <li><a href="/Programas/spa-website/Services/Products.html">Products</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="contact-hero">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title">Get In Touch</h1>
+      <p class="hero-subtitle" id="hero-subtitle">We're here to help you on your wellness journey</p>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- Contact Methods -->
+  <section class="contact-methods">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-icon">
+            <span class="icon">📍</span>
+          </div>
+          <div class="contact-info">
+            <h3>Visit Our Spa</h3>
+            <p>123 Wellness Avenue Orange City</p>
+            <p>FLORIDA, EE.UU</p>
+            <button class="action-btn" onclick="openMap()">Get Directions</button>
+          </div>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-icon">
+            <span class="icon">📞</span>
+          </div>
+          <div class="contact-info">
+            <h3>Call Us</h3>
+            <p>+57 1 555-123-4567</p>
+            <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+            <button class="action-btn" onclick="callUs()">Call Now</button>
+          </div>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="contact-icon">
+            <span class="icon">✉️</span>
+          </div>
+          <div class="contact-info">
+            <h3>Email Us</h3>
+            <p>contact@laraspa.com</p>
+            <p>We respond within 24 hours</p>
+            <button class="action-btn" onclick="emailUs()">Send Email</button>
+          </div>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="contact-icon">
+            <span class="icon">🌐</span>
+          </div>
+          <div class="contact-info">
+            <h3>Follow Us</h3>
+            <p>@LaraSpa</p>
+            <p>Stay updated with our latest offers</p>
+            <button class="action-btn" onclick="followUs()">Follow</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="contact-form-section">
+    <div class="container">
+      <div class="form-wrapper">
+        <div class="form-header" data-aos="fade-down">
+          <h2>Send Us a Message</h2>
+          <p>Ready to book your appointment or have questions? We'd love to hear from you.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-aos="fade-up" data-aos-delay="200">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" required>
+              <span class="form-icon">👤</span>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" required>
+              <span class="form-icon">👤</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+              <span class="form-icon">✉️</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone">
+              <span class="form-icon">📞</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Interested Service</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option value="facial">Facial Treatments</option>
+              <option value="brows">Brows & Lashes</option>
+              <option value="body">Body Treatments</option>
+              <option value="waxing">Waxing Services</option>
+              <option value="consultation">Consultation</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="form-icon">✨</span>
+          </div>
+
+          <div class="form-group">
+            <label for="preferredDate">Preferred Date</label>
+            <input type="date" id="preferredDate" name="preferredDate">
+            <span class="form-icon">📅</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your needs, preferences, or any questions you have..."></textarea>
+            <span class="form-icon message-icon">💬</span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loading" style="display: none;">Sending...</span>
+            </button>
+            <button type="reset" class="reset-btn">Clear Form</button>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess" style="display: none;">
+          <div class="success-icon">✅</div>
+          <h3>Message Sent Successfully!</h3>
+          <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="container">
+      <div class="map-header" data-aos="fade-up">
+        <h2>Find Us</h2>
+        <p>Located in the heart of Bogotá, our spa is easily accessible and surrounded by tranquil surroundings.</p>
+      </div>
+      
+      <div class="map-container" data-aos="fade-up" data-aos-delay="200">
+        <div class="map-placeholder">
+          <div class="map-content">
+            <div class="location-marker">📍</div>
+            <h3>LARA Spa</h3>
+            <p>123 Wellness Avenue<br>FLORIDA, EE.UU.</p>
+            <button class="map-btn" onclick="openMap()">Open in Maps</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="location-details" data-aos="fade-up" data-aos-delay="300">
+        <div class="detail-grid">
+          <div class="detail-item">
+            <span class="detail-icon">🚗</span>
+            <div class="detail-content">
+              <h4>Parking</h4>
+              <p>Free parking available</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">🚌</span>
+            <div class="detail-content">
+              <h4>Public Transport</h4>
+              <p>Bus stop 2 minutes walk</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">♿</span>
+            <div class="detail-content">
+              <h4>Accessibility</h4>
+              <p>Wheelchair accessible</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">🕒</span>
+            <div class="detail-content">
+              <h4>Hours</h4>
+              <p>Mon-Sat: 9AM-8PM<br>Sun: 10AM-6PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-header" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Find answers to common questions about our services and booking process.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>How far in advance should I book my appointment?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>We recommend booking at least 1-2 weeks in advance, especially for weekend appointments. However, we often have same-day availability for certain services.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>What should I expect during my first visit?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Your first visit includes a consultation to understand your skin type and goals. We'll discuss your preferences and recommend the best treatments for you.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>Do you offer package deals or memberships?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes! We offer various package deals and membership options that provide significant savings. Contact us to learn about our current promotions.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>What is your cancellation policy?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>We require at least 24 hours notice for cancellations. Late cancellations may be subject to a fee. We understand that emergencies happen and will work with you when possible.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>Are your products suitable for sensitive skin?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely! We use high-quality, gentle products and can customize treatments for sensitive skin. During your consultation, we'll discuss any skin sensitivities you may have.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Start Your Wellness Journey?</h2>
+        <p class="cta-description">Book your appointment today and experience the LARA difference.</p>
+        <div class="cta-buttons">
+          <button class="cta-btn primary" onclick="scrollToForm()">Book Now</button>
+          <a href="tel:+5715551234567" class="cta-btn secondary">Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>LARA Spa</h3>
+          <p>Your wellness destination in Florida</p>
+          <div class="social-links">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/Programas/spa-website/Websites/index.html">Home</a></li>
+            <li><a href="/Programas/spa-website/Services/Service.html">Services</a></li>
+            <li><a href="/Programas/spa-website/Services/Products.html">Products</a></li>
+            <li><a href="/Programas/spa-website/Websites/Contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>📍 123 Wellness Avenue, FLORIDA, EE.UU.</p>
+          <p>📞 +57 1 555-123-4567</p>
+          <p>✉️ contact@laraspa.com</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 LARA Spa - All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/Programas/spa-website/Scripts/contactScript.js"></script>
+</body>
+</html>
